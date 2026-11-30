@@ -1,0 +1,238 @@
+// Oral and Gut Health Survey, SrvOAG. Source: Oral and Gut Health Survey_Mark up_English (11/2026 update).
+//{"version":"1.0"}
+{"name":"D_193044131"}
+
+[SRVOAG_OAGINTRO_V1R0] <b>Oral and Gut Health Survey</b>
+
+We have questions about your oral and gut health, including habits like brushing and flossing, and your typical bowel movements. Your answers will help the Connect team learn more about how oral and gut health may relate to cancer risk.
+
+[D_350251057?] Overall, how would you rate the health of your teeth and gums?
+(670680466) Excellent
+(927477599) Very Good
+(719933364) Good
+(131550264) Fair
+(138752522) Poor
+(178420302) Don’t Know
+
+[D_395108207?] <b>Oral Hygiene Products</b>
+
+Next, we have a few questions about your oral health and routine. Do you use any of these oral hygiene products? Select all that apply.
+
+[203919683] Toothbrush
+[807884576] Floss
+[165596977] Water-based flosser or pick/jet
+[578402172] Tongue Cleaner or Scraper
+[184513726] Teeth-whiteners (strips, etc.)
+[390351864] Mouthwash
+
+[D_619489703?,displayif=equals(D_395108207,203919683)] How often do you use a toothbrush?
+(648960871) Never
+(693256778) Less than once per week
+(735330419) Once or twice per week
+(138332277) Three to five times per week
+(858624942) Once per day
+(850675416) Two or more times per day
+
+[D_829809804?,displayif=equals(D_395108207,807884576)] How often do you use floss?
+(648960871) Never
+(693256778) Less than once per week
+(735330419) Once or twice per week
+(138332277) Three to five times per week
+(858624942) Once per day
+(850675416) Two or more times per day
+
+[D_595831652?,displayif=equals(D_395108207,165596977)] How often do you use a water-based flosser or pick/jet?
+(648960871) Never
+(693256778) Less than once per week
+(735330419) Once or twice per week
+(138332277) Three to five times per week
+(858624942) Once per day
+(850675416) Two or more times per day
+
+[D_240908154?,displayif=equals(D_395108207,578402172)] How often do you use a tongue cleaner or scraper?
+(648960871) Never
+(693256778) Less than once per week
+(735330419) Once or twice per week
+(138332277) Three to five times per week
+(858624942) Once per day
+(850675416) Two or more times per day
+
+[D_727040959?,displayif=equals(D_395108207,184513726)] How often do you use teeth-whiteners (such as whitening strips)?
+(648960871) Never
+(693256778) Less than once per week
+(735330419) Once or twice per week
+(138332277) Three to five times per week
+(858624942) Once per day
+(850675416) Two or more times per day
+
+[D_421221670?,displayif=equals(D_395108207,390351864)] <b>Mouthwash Products</b>
+
+Do you currently use any of these mouthwash products? Select all that apply.
+
+[950773275] Alcohol-based mouthwash (such as Scope® or LISTERINE®)
+[762727133] Alcohol-free mouthwash (such as LISTERINE® Zero)
+[877842367] Chlorhexidine mouthwash (such as Peridex™, PerioGard®, or Paroex®)
+[886771318] Fluoride mouthwash (such as ACT®)
+[404389800] Peroxide mouthwash (such as Colgate® Peroxyl® Mouth Sore Rinse)
+[463302301] Cetylpyridinium chloride mouthwash (such as Crest® Pro-Health)
+[259744087] Mouthwash for sensitive teeth (such as Sensodyne®)
+[523660949] Mouthwash for dry mouth (such as biotène®)
+
+[D_819706407?,displayif=and(equals(D_395108207,390351864),equals(D_421221670,950773275))] How often do you use alcohol-based mouthwash (such as Scope® or LISTERINE®)?
+(648960871) Never
+(693256778) Less than once per week
+(735330419) Once or twice per week
+(138332277) Three to five times per week
+(858624942) Once per day
+(850675416) Two or more times per day
+
+[D_881633719?,displayif=and(equals(D_395108207,390351864),equals(D_421221670,762727133))] How often do you use alcohol-free mouthwash (such as LISTERINE® Zero)?
+(648960871) Never
+(693256778) Less than once per week
+(735330419) Once or twice per week
+(138332277) Three to five times per week
+(858624942) Once per day
+(850675416) Two or more times per day
+
+[D_711736213?,displayif=and(equals(D_395108207,390351864),equals(D_421221670,877842367))] How often do you use chlorhexidine mouthwash (such as Peridex™, PerioGard®, or Paroex®)?
+(648960871) Never
+(693256778) Less than once per week
+(735330419) Once or twice per week
+(138332277) Three to five times per week
+(858624942) Once per day
+(850675416) Two or more times per day
+
+[D_271218268?,displayif=and(equals(D_395108207,390351864),equals(D_421221670,886771318))] How often do you use fluoride mouthwash (such as ACT®)?
+(648960871) Never
+(693256778) Less than once per week
+(735330419) Once or twice per week
+(138332277) Three to five times per week
+(858624942) Once per day
+(850675416) Two or more times per day
+
+[D_202565396?,displayif=and(equals(D_395108207,390351864),equals(D_421221670,404389800))] How often do you use peroxide mouthwash (such as Colgate® Peroxyl® Mouth Sore Rinse)?
+(648960871) Never
+(693256778) Less than once per week
+(735330419) Once or twice per week
+(138332277) Three to five times per week
+(858624942) Once per day
+(850675416) Two or more times per day
+
+[D_349642119?,displayif=and(equals(D_395108207,390351864),equals(D_421221670,463302301))] How often do you use cetylpyridinium chloride mouthwash (such as Crest® Pro-Health)?
+(648960871) Never
+(693256778) Less than once per week
+(735330419) Once or twice per week
+(138332277) Three to five times per week
+(858624942) Once per day
+(850675416) Two or more times per day
+
+[D_192985566?,displayif=and(equals(D_395108207,390351864),equals(D_421221670,259744087))] How often do you use mouthwash for sensitive teeth (such as Sensodyne®)?
+(648960871) Never
+(693256778) Less than once per week
+(735330419) Once or twice per week
+(138332277) Three to five times per week
+(858624942) Once per day
+(850675416) Two or more times per day
+
+[D_425646111?,displayif=and(equals(D_395108207,390351864),equals(D_421221670,523660949))] How often do you use mouthwash for dry mouth (such as biotène®)?
+(648960871) Never
+(693256778) Less than once per week
+(735330419) Once or twice per week
+(138332277) Three to five times per week
+(858624942) Once per day
+(850675416) Two or more times per day
+
+[D_899251483_V2?] <b>Permanent Teeth Lost</b>
+
+Have you lost any of your permanent adult teeth, not including tooth crowns or your wisdom teeth? Select all that apply.
+
+[551489317*] No, I haven’t lost any teeth
+[812107266] Yes, from accident or injury
+[452438775] Yes, from tooth decay or disease
+[886864375] Yes, for some other reason
+
+[D_724589244?,displayif=equals(D_899251483_V2,812107266)] How many teeth have you lost from accident or injury? Do not include tooth crowns or wisdom teeth.
+(349122068) 1
+(194129782) 2 to 4
+(922737557) 5 to 9
+(945387130) 10 or more
+(383505459) More than one, but not sure how many
+(832322940) Don’t know
+
+[D_957305523?,displayif=equals(D_899251483_V2,452438775)] How many teeth have you lost from tooth decay or disease? Do not include tooth crowns or wisdom teeth.
+(349122068) 1
+(194129782) 2 to 4
+(922737557) 5 to 9
+(945387130) 10 or more
+(383505459) More than one, but not sure how many
+(178420302) Don’t know
+
+[D_360678252?,displayif=equals(D_899251483_V2,886864375)] How many teeth have you lost for reasons other than tooth decay or disease, or accident or injury? Do not include tooth crowns or wisdom teeth.
+(349122068) 1
+(194129782) 2 to 4
+(922737557) 5 to 9
+(945387130) 10 or more
+(383505459) More than one, but not sure how many
+(178420302) Don’t know
+
+[D_542661394?] Do you currently use any type of dentures or dental appliance? Please select all you have.
+
+[167336253*] No, I have no dentures or dental appliances
+[329536041] Dental Bridge
+[365685000] Partial denture
+[215662651] Full denture
+[656498939] Dental Implants
+[181769837] Other (such as permanent and removable retainers, Invisalign®, or braces)
+[178420302*] Don’t know
+
+[D_339570897?] <b>Oral Health</b>
+
+When did you last have a professional cleaning by a dentist or hygienist?
+(317567178) In the past month
+(891558680) More than a month ago, but in the past 6 months
+(796081734) More than 6 months ago, but in the past year
+(752219885) More than a year ago, but in the past 2 years
+(314487612) More than 2 years ago
+(178420302) Don’t know
+
+[D_983043203?] Have you ever had a cavity in any of your permanent adult teeth? Please include root caries, which are cavities on the root of the tooth.
+(353358909) Yes
+(104430631) No
+(178420302) Don’t know
+
+[D_736028153?] Has a dentist ever told you that you have gum disease (periodontal disease)?
+(353358909) Yes
+(104430631) No
+(178420302) Don’t know
+
+[D_792134396?] Have you ever had treatment for gum disease, such as scaling <u>or</u> root planing, sometimes called “deep cleaning”?
+(353358909) Yes
+(104430631) No
+(178420302) Don’t know
+
+[D_232817695?] <b>Gut Health</b>
+
+What does your typical bowel movement (poop) look like?
+
+<img src="https:&#47;&#47;episphere.github.io/questionnaire/images/BristolStoolChart.jpg" alt="Bristol Stool Chart showing stool types 1 through 7" width="600" style="max-width:100%;height:auto;">
+
+(146477090) Type 1
+(573635975) Type 2
+(670409478) Type 3
+(179180427) Type 4
+(757707533) Type 5
+(349679026) Type 6
+(246463892) Type 7
+(178420302) Don’t know
+(746038746) Prefer not to answer
+
+[D_293416815?] How often do you usually have a bowel movement (poop)?
+(505919089) More than once per day
+(858624942) Once per day
+(227293208) Every other day
+(969534024) Every 3 to 4 days
+(450046935) Every 5 to 6 days
+(406431556) Once per week or less
+(178420302) Don’t know
+
+[END,end] You have answered all of the questions in this survey. To submit your answers, select the “Submit Survey” button.

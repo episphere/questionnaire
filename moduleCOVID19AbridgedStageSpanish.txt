@@ -1,0 +1,92 @@
+// COVID-19 (Abridged) Survey, SrvC19. Source: COVID19 (Abridged)_Updated Survey_Mark Up_Spanish (updated 11/19/2026).
+// TODO: Long COVID "Ninguno" translation pending Deanna.
+//{"version":"1.0"}
+{"name":"D_408693886"}
+
+[SRVC19_C19INTRO_V1R0] <b>Encuesta sobre COVID-19</b>
+
+Las preguntas de esta encuesta son sobre COVID-19. Le preguntaremos si alguna vez tuvo COVID, qué tan enfermo estuvo, si tuvo algún problema de salud posterior y si se vacunó. Responda cada pregunta lo mejor que pueda, incluso si no sabe la respuesta con seguridad.
+
+[D_494226443?] ¿Ha tenido alguna vez COVID-19?
+(353358909) Sí
+(104430631) No -> D_116513065
+(178420302) No estoy seguro -> D_116513065
+< #NR -> D_116513065 >
+
+[D_860011428?,displayif=equals(D_494226443,353358909)] ¿Cuántas veces ha tenido COVID-19? Incluso si no conoce la respuesta exacta, ingrese un número aproximado.
+
+|__|__| min=1 max=25| veces
+
+[D_712477062?,displayif=equals(D_494226443,353358909)] Cuando tuvo COVID-19, ¿tuvo algún síntoma?
+(353358909) Sí
+(104430631) No -> D_737077131
+< #NR -> D_737077131 >
+
+[D_502853151?,displayif=equals(D_712477062,353358909)] Mientras tenía sus peores síntomas de COVID-19, ¿estos interfirieron con sus actividades diarias o le impidieron realizarlas?
+(111520945) No, para nada
+(548628123) Un poco
+(567908725) Algo
+(760969884) Bastante
+(464631026) Mucho
+
+[D_737077131?,displayif=equals(D_494226443,353358909)] <b>Complicaciones</b>
+
+Alguna de las veces que tuvo COVID-19, ¿sufrió alguna de las siguientes complicaciones? Marque todo lo que corresponda.
+
+[503218834*] Ninguna
+[928530823] Choque séptico (una afección potencialmente mortal con síntomas tales como dificultad para respirar, escalofríos, reducción de orina y confusión)
+[108733102] Neumonía (una infección pulmonar o respiratoria) como complicación de COVID-19
+[389465772] Coágulos de sangre
+[775313030] Permaneció en un hospital durante la noche por algún síntoma o enfermedad relacionados con el COVID-19
+
+[D_811357927?,displayif=equals(D_737077131,775313030)] ¿Cuántas noches permaneció en el hospital? Si pasó varias noches en el hospital, sume todas las noches de cada una de sus internaciones.
+
+|__|__|__| min=1 max=180| noches
+
+[D_435597481?,displayif=equals(D_737077131,775313030)] Mientras estuvo en el hospital, ¿recibió alguno de los siguientes tratamientos? Marque todo lo que corresponda.
+
+[782396371] Oxígeno (por mascarilla o nariz)
+[984121390] Tubo de respiración o respirador
+[179406442] Tratamiento en una “unidad de cuidados intensivos” o con control de una UCI
+[893966847] Tratamiento de diálisis
+[535003378*] Nada de lo anterior
+[178420302*] No sé
+
+[D_852404375?,displayif=and(equals(D_737077131,775313030),equals(D_435597481,179406442))] ¿Cuántos días recibió tratamiento en una <b>“unidad de cuidados intensivos” o con control de una UCI</b>?
+
+|__|__|__| min=0 max=valueOrDefault("D_811357927",180)| días
+
+[D_867080871?,displayif=equals(D_494226443,353358909)] <b>COVID-19 prolongado</b>
+
+Algunas personas que han sufrido COVID-19 informaron efectos a largo plazo de su enfermedad. Desde que le diagnosticaron COVID-19, ¿ha presentado alguno de los siguientes síntomas durante <b>más de 4 semanas</b>? Marque todo lo que corresponda.
+
+[488415137] Pérdida del gusto o del olfato
+[167695804] Cambios en el apetito
+[730334054] Sensación general de mayor cansancio que antes
+[215996690] Dificultad para recordar cosas
+[462737492] Dificultad para prestar atención
+[469675296] Dificultad para pensar o tomar decisiones
+[962475128] Dificultad para respirar
+[989576239] Incapacidad de hacer ejercicio a su nivel habitual
+[338613869] Incapacidad de volver al trabajo o a estudiar
+[126794793] Incapacidad de retomar sus actividades habituales
+[218793117] Sensación de debilidad, cansancio o enfermedad 24 a 48 horas después de hacer actividad física o ejercicio
+[524096053] Sensación de aturdimiento o mareo
+[814101706] Períodos de ritmo cardíaco acelerado
+[635026188] Problemas para dormir
+[238135048] Cambios en su estado de ánimo y emociones (como sentir tristeza, angustia o enojo más de lo habitual)
+[632714520] Dolores musculares
+[535003378*] Ninguno
+
+[D_110872086?,displayif=equals(D_494226443,353358909)] Desde su diagnóstico de COVID-19, ¿ha presentado algún otro síntoma?
+(707601969:D_677034604) Sí, |__|id=D_637540387|
+(104430631:D_677034604) No
+
+[D_116513065?] <b>Vacunación</b>
+
+¿Se ha vacunado contra el COVID-19 <b>en el último año</b>?
+(353358909) Sí
+(104430631) No
+(178420302) No sé
+
+[END,end] Ha respondido todas las preguntas de esta encuesta. Para enviar sus respuestas, haga clic en el botón “Enviar Encuesta”.

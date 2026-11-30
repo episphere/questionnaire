@@ -1,0 +1,91 @@
+// COVID-19 (Abridged) Survey, SrvC19. Source: COVID19 (Abridged)_Updated Survey_Mark Up_English (updated 11/19/2026).
+//{"version":"1.0"}
+{"name":"D_408693886"}
+
+[SRVC19_C19INTRO_V1R0] <b>COVID-19 Survey</b>
+
+The questions in this survey are about COVID-19. We'll ask if you ever had COVID, how sick you got, any health problems that followed, and whether you were vaccinated. Please answer each question as best you can, even if you're unsure.
+
+[D_494226443?] Have you ever had COVID-19?
+(353358909) Yes
+(104430631) No -> D_116513065
+(178420302) Unsure -> D_116513065
+< #NR -> D_116513065 >
+
+[D_860011428?,displayif=equals(D_494226443,353358909)] How many times have you had COVID-19? Please estimate even if you are not sure.
+
+|__|__| min=1 max=25| times
+
+[D_712477062?,displayif=equals(D_494226443,353358909)] When you had COVID-19, did you have any symptoms?
+(353358909) Yes
+(104430631) No -> D_737077131
+< #NR -> D_737077131 >
+
+[D_502853151?,displayif=equals(D_712477062,353358909)] When you were experiencing your worst COVID-19 symptoms, did they interfere with or stop you from doing your daily activities?
+(111520945) Not at all
+(548628123) A little bit
+(567908725) Somewhat
+(760969884) Quite a bit
+(464631026) Very much
+
+[D_737077131?,displayif=equals(D_494226443,353358909)] <b>Complications</b>
+
+During any of the times that you had COVID-19, did you have any of the following complications? Select all that apply.
+
+[503218834*] None
+[928530823] Septic shock (a life-threatening condition with symptoms like difficulty breathing, chills, peeing less, and confusion)
+[108733102] Pneumonia (a lung or respiratory infection) as a complication of COVID-19
+[389465772] Blood clots
+[775313030] Stayed in the hospital overnight for any symptoms or illness related to COVID-19
+
+[D_811357927?,displayif=equals(D_737077131,775313030)] How many nights did you stay in the hospital? If you had multiple overnight stays, please add up all of the nights from each of your stays.
+
+|__|__|__| min=1 max=180| nights
+
+[D_435597481?,displayif=equals(D_737077131,775313030)] While you were in the hospital, did you get any of the treatments below? Select all that apply.
+
+[782396371] Oxygen (by mask or nose)
+[984121390] A breathing tube or ventilator
+[179406442] Treatment in an “intensive care unit” or ICU monitoring
+[893966847] Dialysis treatment
+[535003378*] None of the above
+[178420302*] Don’t know
+
+[D_852404375?,displayif=and(equals(D_737077131,775313030),equals(D_435597481,179406442))] How many days were you treated in an <b>“intensive care unit” or with ICU monitoring</b>?
+
+|__|__|__| min=0 max=valueOrDefault("D_811357927",180)| days
+
+[D_867080871?,displayif=equals(D_494226443,353358909)] <b>Long COVID-19</b>
+
+Some people who have had COVID-19 reported long-term effects from their illness. Since your COVID-19 diagnosis, have you experienced any of the following symptoms for <b>longer than 4 weeks</b>? Select all that apply.
+
+[488415137] Loss of taste or smell
+[167695804] Appetite changes
+[730334054] Feeling generally more tired than you used to feel
+[215996690] Trouble remembering things
+[462737492] Trouble paying attention
+[469675296] Trouble thinking or making decisions
+[962475128] Shortness of breath
+[989576239] Not able to exercise at your usual level
+[338613869] Not able to return to work or school
+[126794793] Not able to return to your usual activities
+[218793117] Feeling weak, tired and/or sick 24-48 hours after physical activity or exercise
+[524096053] Feeling lightheaded or dizzy
+[814101706] Periods of racing heart rate
+[635026188] Trouble sleeping
+[238135048] Changes in your mood and emotions (such as feeling sad, anxious, or annoyed more than usual)
+[632714520] Muscle aches
+[535003378*] None
+
+[D_110872086?,displayif=equals(D_494226443,353358909)] Since your COVID-19 diagnosis, have you experienced any other symptoms?
+(707601969:D_677034604) Yes, |__|id=D_637540387|
+(104430631:D_677034604) No
+
+[D_116513065?] <b>Vaccination</b>
+
+Have you had a vaccine for COVID-19 <b>in the past year</b>?
+(353358909) Yes
+(104430631) No
+(178420302) Don’t know
+
+[END,end] You have answered all of the questions in this survey. To submit your answers, select the “Submit Survey” button.

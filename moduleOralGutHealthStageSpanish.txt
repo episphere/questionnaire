@@ -1,0 +1,238 @@
+// Oral and Gut Health Survey, SrvOAG. Source: Oral and Gut Health Survey_Mark up_Spanish (11/2026 update).
+//{"version":"1.0"}
+{"name":"D_193044131"}
+
+[SRVOAG_OAGINTRO_V1R0] <b>Encuesta de salud bucal e intestinal</b>
+
+Tenemos preguntas sobre su salud bucal e intestinal, incluidos hábitos como el cepillado y el uso de hilo dental, y sus deposiciones típicas. Sus respuestas ayudarán al equipo de Connect a hacer más descubrimientos sobre cómo la salud bucal e intestinal podría relacionarse con el riesgo de cáncer.
+
+[D_350251057?] En general, ¿cómo calificaría la salud de sus dientes y encías?
+(670680466) Excelente
+(927477599) Muy buena
+(719933364) Buena
+(131550264) Aceptable
+(138752522) Mala
+(178420302) No sé
+
+[D_395108207?] <b>Productos de higiene bucal</b>
+
+A continuación, tenemos algunas preguntas sobre su salud bucal y su rutina.<br/><br/>¿Utiliza alguno de estos productos de higiene bucal? Marque todo lo que corresponda.
+
+[203919683] Cepillo de dientes
+[807884576] Hilo dental
+[165596977] Hilo dental de agua o limpiador interdental/irrigador bucal
+[578402172] Limpiador o raspador de lengua
+[184513726] Blanqueadores dentales (tiras, etc.)
+[390351864] Enjuague bucal
+
+[D_619489703?,displayif=equals(D_395108207,203919683)] ¿Con qué frecuencia se cepilla los dientes?
+(648960871) Nunca
+(693256778) Menos de una vez por semana
+(735330419) Una o dos veces por semana
+(138332277) De tres a cinco veces por semana
+(858624942) Una vez al día
+(850675416) Dos o más veces al día
+
+[D_829809804?,displayif=equals(D_395108207,807884576)] ¿Con qué frecuencia usa hilo dental?
+(648960871) Nunca
+(693256778) Menos de una vez por semana
+(735330419) Una o dos veces por semana
+(138332277) De tres a cinco veces por semana
+(858624942) Una vez al día
+(850675416) Dos o más veces al día
+
+[D_595831652?,displayif=equals(D_395108207,165596977)] ¿Con qué frecuencia utiliza hilo dental de agua o limpiador interdental/irrigador bucal?
+(648960871) Nunca
+(693256778) Menos de una vez por semana
+(735330419) Una o dos veces por semana
+(138332277) De tres a cinco veces por semana
+(858624942) Una vez al día
+(850675416) Dos o más veces al día
+
+[D_240908154?,displayif=equals(D_395108207,578402172)] ¿Con qué frecuencia usa limpiador o raspador de lengua?
+(648960871) Nunca
+(693256778) Menos de una vez por semana
+(735330419) Una o dos veces por semana
+(138332277) De tres a cinco veces por semana
+(858624942) Una vez al día
+(850675416) Dos o más veces al día
+
+[D_727040959?,displayif=equals(D_395108207,184513726)] ¿Con qué frecuencia usa blanqueadores dentales (por ejemplo, tiras blanqueadoras)?
+(648960871) Nunca
+(693256778) Menos de una vez por semana
+(735330419) Una o dos veces por semana
+(138332277) De tres a cinco veces por semana
+(858624942) Una vez al día
+(850675416) Dos o más veces al día
+
+[D_421221670?,displayif=equals(D_395108207,390351864)] <b>Productos de enjuague bucal</b>
+
+¿Utiliza en la actualidad alguno de estos productos de enjuague bucal? Marque todo lo que corresponda.
+
+[950773275] Enjuague bucal a base de alcohol (como Scope® o LISTERINE®)
+[762727133] Enjuague bucal sin alcohol (como LISTERINE® Zero)
+[877842367] Enjuague bucal con clorhexidina (como Peridex™, PerioGard® o Paroex®)
+[886771318] Enjuague bucal con flúor (como ACT®)
+[404389800] Enjuague bucal con peróxido (como el enjuague bucal para llagas Colgate® Peroxyl®)
+[463302301] Enjuague bucal con cloruro de cetilpiridinio (como Crest® Pro-Health)
+[259744087] Enjuague bucal para dientes sensibles (como Sensodyne®)
+[523660949] Enjuague bucal para boca seca (como biotène®)
+
+[D_819706407?,displayif=and(equals(D_395108207,390351864),equals(D_421221670,950773275))] ¿Con qué frecuencia usa enjuague bucal a base de alcohol (como Scope® o LISTERINE®)?
+(648960871) Nunca
+(693256778) Menos de una vez por semana
+(735330419) Una o dos veces por semana
+(138332277) De tres a cinco veces por semana
+(858624942) Una vez al día
+(850675416) Dos o más veces al día
+
+[D_881633719?,displayif=and(equals(D_395108207,390351864),equals(D_421221670,762727133))] ¿Con qué frecuencia usa enjuague bucal sin alcohol (como LISTERINE® Zero)?
+(648960871) Nunca
+(693256778) Menos de una vez por semana
+(735330419) Una o dos veces por semana
+(138332277) De tres a cinco veces por semana
+(858624942) Una vez al día
+(850675416) Dos o más veces al día
+
+[D_711736213?,displayif=and(equals(D_395108207,390351864),equals(D_421221670,877842367))] ¿Con qué frecuencia usa enjuague bucal con clorhexidina (como Peridex™, PerioGard® o Paroex®)?
+(648960871) Nunca
+(693256778) Menos de una vez por semana
+(735330419) Una o dos veces por semana
+(138332277) De tres a cinco veces por semana
+(858624942) Una vez al día
+(850675416) Dos o más veces al día
+
+[D_271218268?,displayif=and(equals(D_395108207,390351864),equals(D_421221670,886771318))] ¿Con qué frecuencia usa enjuague bucal con flúor (como ACT®)?
+(648960871) Nunca
+(693256778) Menos de una vez por semana
+(735330419) Una o dos veces por semana
+(138332277) De tres a cinco veces por semana
+(858624942) Una vez al día
+(850675416) Dos o más veces al día
+
+[D_202565396?,displayif=and(equals(D_395108207,390351864),equals(D_421221670,404389800))] ¿Con qué frecuencia usa enjuague bucal con peróxido (como el enjuague bucal para llagas Colgate® Peroxyl®)?
+(648960871) Nunca
+(693256778) Menos de una vez por semana
+(735330419) Una o dos veces por semana
+(138332277) De tres a cinco veces por semana
+(858624942) Una vez al día
+(850675416) Dos o más veces al día
+
+[D_349642119?,displayif=and(equals(D_395108207,390351864),equals(D_421221670,463302301))] ¿Con qué frecuencia usa enjuague bucal con cloruro de cetilpiridinio (como Crest® Pro-Health)?
+(648960871) Nunca
+(693256778) Menos de una vez por semana
+(735330419) Una o dos veces por semana
+(138332277) De tres a cinco veces por semana
+(858624942) Una vez al día
+(850675416) Dos o más veces al día
+
+[D_192985566?,displayif=and(equals(D_395108207,390351864),equals(D_421221670,259744087))] ¿Con qué frecuencia usa enjuague bucal para dientes sensibles (como Sensodyne®)?
+(648960871) Nunca
+(693256778) Menos de una vez por semana
+(735330419) Una o dos veces por semana
+(138332277) De tres a cinco veces por semana
+(858624942) Una vez al día
+(850675416) Dos o más veces al día
+
+[D_425646111?,displayif=and(equals(D_395108207,390351864),equals(D_421221670,523660949))] ¿Con qué frecuencia usa enjuague bucal para boca seca (como biotène®)?
+(648960871) Nunca
+(693256778) Menos de una vez por semana
+(735330419) Una o dos veces por semana
+(138332277) De tres a cinco veces por semana
+(858624942) Una vez al día
+(850675416) Dos o más veces al día
+
+[D_899251483_V2?] <b>Dientes permanentes perdidos</b>
+
+¿Ha perdido alguno de sus dientes permanentes de adulto, sin incluir coronas dentales ni muelas del juicio? Marque todo lo que corresponda.
+
+[551489317*] No, no he perdido ningún diente
+[812107266] Sí, por accidente o lesión
+[452438775] Sí, por caries o enfermedades
+[886864375] Sí, por alguna otra razón
+
+[D_724589244?,displayif=equals(D_899251483_V2,812107266)] ¿Cuántos dientes ha perdido por accidente o lesión? No incluya coronas dentales ni muelas del juicio.
+(349122068) 1
+(194129782) 2 a 4
+(922737557) 5 a 9
+(945387130) 10 o más
+(383505459) Más de uno, pero no estoy seguro de cuántos
+(832322940) No sé
+
+[D_957305523?,displayif=equals(D_899251483_V2,452438775)] ¿Cuántos dientes ha perdido por caries o enfermedad dental? No incluya coronas dentales ni muelas del juicio.
+(349122068) 1
+(194129782) 2 a 4
+(922737557) 5 a 9
+(945387130) 10 o más
+(383505459) Más de uno, pero no estoy seguro de cuántos
+(178420302) No sé
+
+[D_360678252?,displayif=equals(D_899251483_V2,886864375)] ¿Cuántos dientes ha perdido por razones que no sean caries, enfermedad dental, accidente o lesión? No incluya coronas dentales ni muelas del juicio.
+(349122068) 1
+(194129782) 2 a 4
+(922737557) 5 a 9
+(945387130) 10 o más
+(383505459) Más de uno, pero no estoy seguro de cuántos
+(178420302) No sé
+
+[D_542661394?] ¿Utiliza en la actualidad algún tipo de dentadura postiza o aparato dental? Seleccione todo lo que tenga.
+
+[167336253*] No, no tengo dentadura postiza ni aparatos dentales
+[329536041] Puente dental
+[365685000] Dentadura postiza parcial
+[215662651] Dentadura postiza completa
+[656498939] Implantes dentales
+[181769837] Otro (como retenedores permanentes y extraíbles, Invisalign® o brackets)
+[178420302*] No sé
+
+[D_339570897?] <b>Salud bucal</b>
+
+¿Cuándo fue la última vez que un dentista o higienista le hizo una limpieza dental profesional?
+(317567178) En el último mes
+(891558680) Hace más de un mes, pero en los últimos 6 meses
+(796081734) Hace más de 6 meses, pero en el último año
+(752219885) Hace más de un año, pero en los últimos 2 años
+(314487612) Hace más de 2 años
+(178420302) No sé
+
+[D_983043203?] ¿Alguna vez ha tenido caries en alguno de sus dientes permanentes de adulto? Incluya la caries radicular, que es caries en la raíz del diente.
+(353358909) Sí
+(104430631) No
+(178420302) No sé
+
+[D_736028153?] ¿Alguna vez un dentista le ha dicho que tiene gingivitis (enfermedad de las encías o periodontal)?
+(353358909) Sí
+(104430631) No
+(178420302) No sé
+
+[D_792134396?] ¿Alguna vez ha recibido tratamiento por gingivitis, como raspado de encías <u>o</u> alisado radicular, a veces llamado “limpieza profunda”?
+(353358909) Sí
+(104430631) No
+(178420302) No sé
+
+[D_232817695?] <b>Salud intestinal</b>
+
+¿Cómo es su deposición (caca) típica?
+
+<img src="https:&#47;&#47;episphere.github.io/questionnaire/images/BristolStoolChart.jpg" alt="Escala de heces de Bristol con los tipos de heces 1 a 7" width="600" style="max-width:100%;height:auto;">
+
+(146477090) Tipo 1
+(573635975) Tipo 2
+(670409478) Tipo 3
+(179180427) Tipo 4
+(757707533) Tipo 5
+(349679026) Tipo 6
+(246463892) Tipo 7
+(178420302) No sé
+(746038746) Prefiero no responder
+
+[D_293416815?] ¿Con qué frecuencia suele defecar (hacer caca)?
+(505919089) Más de una vez al día
+(858624942) Una vez al día
+(227293208) Día por medio
+(969534024) Cada 3 a 4 días
+(450046935) Cada 5 a 6 días
+(406431556) Una vez a la semana o menos
+(178420302) No sé
+
+[END,end] Ha respondido todas las preguntas de esta encuesta. Para enviar sus respuestas, haga clic en el botón “Enviar Encuesta”.
