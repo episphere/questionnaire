@@ -214,7 +214,7 @@ A continuación, tenemos algunas preguntas sobre su salud bucal y su rutina.<br/
 
 ¿Cómo es su deposición (caca) típica?
 
-<img src="https:&#47;&#47;episphere.github.io/questionnaire/images/BristolStoolChart.jpg" alt="Escala de heces de Bristol con los tipos de heces 1 a 7" width="600" style="max-width:100%;height:auto;">
+<img src="https:&#47;&#47;episphere.github.io/questionnaire/images/BristolStoolChart_es.jpg" alt="Escala de heces de Bristol con los tipos de heces 1 a 7" width="600" style="max-width:100%;height:auto;">
 
 (146477090) Tipo 1
 (573635975) Tipo 2

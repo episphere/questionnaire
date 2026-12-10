@@ -32,7 +32,7 @@
 
 [SRVMTW_MODULEINTRO_V1R0] <b> At-Home Mouthwash Sample Survey </b>
 
-We have some questions about you and your oral health history. This information will help us better understand your health status today, and how it is related to the mouthwash (saliva) sample you donated.
+We have a few short questions for you about things that could affect your sample, such as whether you brushed your teeth before donating, use tobacco, or took antibiotics in the past two months.
 
 [D_667908442!] Please answer this survey only after you’ve collected your home mouthwash sample. If you haven’t collected it yet, close the survey and return to it after you’ve collected your sample.
 

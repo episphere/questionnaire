@@ -60,6 +60,7 @@ Alguna de las veces que tuvo COVID-19, ¿sufrió alguna de las siguientes compli
 
 Algunas personas que han sufrido COVID-19 informaron efectos a largo plazo de su enfermedad. Desde que le diagnosticaron COVID-19, ¿ha presentado alguno de los siguientes síntomas durante <b>más de 4 semanas</b>? Marque todo lo que corresponda.
 
+[535003378*] Ninguno
 [488415137] Pérdida del gusto o del olfato
 [167695804] Cambios en el apetito
 [730334054] Sensación general de mayor cansancio que antes
@@ -76,7 +77,6 @@ Algunas personas que han sufrido COVID-19 informaron efectos a largo plazo de su
 [635026188] Problemas para dormir
 [238135048] Cambios en su estado de ánimo y emociones (como sentir tristeza, angustia o enojo más de lo habitual)
 [632714520] Dolores musculares
-[535003378*] Ninguno
 
 [D_110872086?,displayif=equals(D_494226443,353358909)] Desde su diagnóstico de COVID-19, ¿ha presentado algún otro síntoma?
 (707601969:D_677034604) Sí, |__|id=D_637540387|
