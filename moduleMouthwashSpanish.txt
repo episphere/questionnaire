@@ -32,7 +32,7 @@
 
 [SRVMTW_MODULEINTRO_V1R0] <b> Cuestionario sobre muestras de enjuague bucal </b>
 
-Tenemos algunas preguntas sobre usted y sus antecedentes de salud bucal. Esta información nos ayudará a comprender más a fondo su estado de salud actual y cómo se relaciona con la muestra de enjuague bucal (saliva) que donó.
+Tenemos algunas preguntas breves para usted sobre factores que podrían afectar su muestra, como si se cepilló los dientes antes de donarla, consumió tabaco o tomó antibióticos en los últimos dos meses.
 
 [D_667908442!] Por favor, responda este cuestionario solamente después de haberse tomado la muestra de enjuague bucal en su casa. Si no lo ha hecho todavía, cierre el cuestionario y vuelva después de haber obtenido su muestra.
 

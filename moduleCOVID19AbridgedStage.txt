@@ -36,7 +36,7 @@ During any of the times that you had COVID-19, did you have any of the following
 [928530823] Septic shock (a life-threatening condition with symptoms like difficulty breathing, chills, peeing less, and confusion)
 [108733102] Pneumonia (a lung or respiratory infection) as a complication of COVID-19
 [389465772] Blood clots
-[775313030] Stayed in the hospital overnight for any symptoms or illness related to COVID-19
+[775313030] Stayed in a hospital overnight for any symptoms or illness related to COVID-19
 
 [D_811357927?,displayif=equals(D_737077131,775313030)] How many nights did you stay in the hospital? If you had multiple overnight stays, please add up all of the nights from each of your stays.
 
@@ -59,6 +59,7 @@ During any of the times that you had COVID-19, did you have any of the following
 
 Some people who have had COVID-19 reported long-term effects from their illness. Since your COVID-19 diagnosis, have you experienced any of the following symptoms for <b>longer than 4 weeks</b>? Select all that apply.
 
+[535003378*] None
 [488415137] Loss of taste or smell
 [167695804] Appetite changes
 [730334054] Feeling generally more tired than you used to feel
@@ -75,7 +76,6 @@ Some people who have had COVID-19 reported long-term effects from their illness.
 [635026188] Trouble sleeping
 [238135048] Changes in your mood and emotions (such as feeling sad, anxious, or annoyed more than usual)
 [632714520] Muscle aches
-[535003378*] None
 
 [D_110872086?,displayif=equals(D_494226443,353358909)] Since your COVID-19 diagnosis, have you experienced any other symptoms?
 (707601969:D_677034604) Yes, |__|id=D_637540387|
