@@ -16,7 +16,7 @@ Tenemos preguntas sobre su salud bucal e intestinal, incluidos hábitos como el 
 
 [D_395108207?] <b>Productos de higiene bucal</b>
 
-A continuación, tenemos algunas preguntas sobre su salud bucal y su rutina.<br/><br/>¿Utiliza alguno de estos productos de higiene bucal? Marque todo lo que corresponda.
+A continuación, tenemos algunas preguntas sobre su salud bucal y su rutina.<br/><br/> ¿Utiliza alguno de estos productos de higiene bucal? Marque todo lo que corresponda.
 
 [203919683] Cepillo de dientes
 [807884576] Hilo dental
