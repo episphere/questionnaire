@@ -59,7 +59,7 @@ During any of the times that you had COVID-19, did you have any of the following
 
 Some people who have had COVID-19 reported long-term effects from their illness. Since your COVID-19 diagnosis, have you experienced any of the following symptoms for <b>longer than 4 weeks</b>? Select all that apply.
 
-[535003378*] None
+[503218834*] None
 [488415137] Loss of taste or smell
 [167695804] Appetite changes
 [730334054] Feeling generally more tired than you used to feel
